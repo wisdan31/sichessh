@@ -1,0 +1,16 @@
+# Compiled executables
+*.exe
+
+# Object files
+*.o
+*.obj
+
+# Debug symbols
+*.pdb
+
+# Build directories
+build/
+dist/
+
+# IDE
+.vscode/
